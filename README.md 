@@ -1,0 +1,7 @@
+# Гардероб по характеру
+ 
+![Lint and deploy](https://github.com/yoshiti/site_model2/actions/workflows/deploy.yml/badge.svg)
+ 
+Онлайн-стилист: тест на тип стиля и подбор гардероба по характеру.
+ 
+Сайт: https://yoshiti.github.io/site_model2/
